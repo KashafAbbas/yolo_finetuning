@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+runs/
+*.pt
+*.png
+.env
+
+# Dataset
+traffic-cone-public-1/
